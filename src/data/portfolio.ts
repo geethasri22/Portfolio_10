@@ -24,7 +24,7 @@ export const portfolioData: PortfolioData = {
     portraitPlaceholderNote:
       "Replace with your portrait at public/images/portrait.jpg and set portraitImagePath in src/data/portfolio.ts",
     // Set portraitImagePath: "/images/portrait.jpg" once you add your photo in public/images/portrait.jpg
-    portraitImagePath: undefined,
+    portraitImagePath: "C:\Users\ADMIN\Downloads\photo.jpeg",
     resumePath: "/Geetha_Sri_Singireddy_Resume.pdf",
     resumeFileName: "Geetha_Sri_Singireddy_Resume.pdf",
   },
